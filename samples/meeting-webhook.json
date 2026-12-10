@@ -1,0 +1,59 @@
+{
+  "id": "mtg_01JFAKE9SAMPLE001",
+  "name": "Weekly Engineering Sync",
+  "createdAt": "2026-12-10T09:00:00Z",
+  "duration": 1800,
+  "url": "https://circleback.ai/meetings/mtg_01JFAKE9SAMPLE001",
+  "recordingUrl": "https://circleback.ai/recordings/rec_01JFAKE9SAMPLE001",
+  "tags": ["engineering", "weekly"],
+  "icalUid": "ical-weekly-eng-20261210@example.com",
+  "attendees": [
+    {
+      "name": "Alice Rivera",
+      "email": "alice@example.com"
+    },
+    {
+      "name": "Bob Chen",
+      "email": "bob@example.com"
+    }
+  ],
+  "notes": "## Summary\nReviewed Q4 webhook reliability targets and deployment checklist.",
+  "actionItems": [
+    {
+      "id": 101,
+      "title": "Add signature verification tests",
+      "description": "Cover missing, wrong-length, and tampered x-signature headers.",
+      "assignee": {
+        "name": "Alice Rivera",
+        "email": "alice@example.com"
+      },
+      "status": "PENDING"
+    },
+    {
+      "id": 102,
+      "title": "Provision production Postgres instance",
+      "description": "Apply sql/schema.sql and verify backups.",
+      "assignee": {
+        "name": "Bob Chen",
+        "email": "bob@example.com"
+      },
+      "status": "DONE"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Alice Rivera",
+      "text": "Let's make sure the webhook receiver verifies raw body HMAC signatures.",
+      "timestamp": 12
+    },
+    {
+      "speaker": "Bob Chen",
+      "text": "Agreed, and we should upsert inside a single transaction.",
+      "timestamp": 28
+    }
+  ],
+  "insights": {
+    "sentiment": "positive",
+    "decisions": ["Use pg directly without an ORM"]
+  }
+}
